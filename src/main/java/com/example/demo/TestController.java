@@ -11,4 +11,9 @@ public class TestController {
     String helloWord(){
         return "hello-world";
     }
+    @GetMapping("test")
+    String testhelloWord(){
+        return "test-hello-world";
+    }
+
 }
